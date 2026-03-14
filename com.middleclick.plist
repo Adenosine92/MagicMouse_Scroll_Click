@@ -6,7 +6,7 @@
     <string>com.middleclick</string>
     <key>ProgramArguments</key>
     <array>
-        <string>/Users/YOUR_USERNAME/middle_click/middle_click</string>
+        <string>/Users/kuba/Desktop/Claude Stuff/middle_click/middle_click</string>
     </array>
     <key>RunAtLoad</key>
     <true/>

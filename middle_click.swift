@@ -1,5 +1,7 @@
 import Cocoa
 
+let appVersion = "1.01"
+
 // MARK: - Trigger
 
 enum Trigger: String, CaseIterable {
@@ -203,6 +205,11 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         }
 
         menu.addItem(.separator())
+
+        let versionItem = NSMenuItem(title: "v\(appVersion)", action: nil, keyEquivalent: "")
+        versionItem.isEnabled = false
+        menu.addItem(versionItem)
+
         menu.addItem(NSMenuItem(title: "Quit", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q"))
 
         statusItem.menu = menu
